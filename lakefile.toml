@@ -1,0 +1,9 @@
+name = "brc"
+defaultTargets = ["BRC"]
+
+[[lean_lib]]
+name = "BRC"
+
+[[lean_exe]]
+name = "brc-demo"
+root = "Demo"

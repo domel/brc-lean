@@ -1,0 +1,17 @@
+name: Verify Lean artifact
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+          test: false
+      - name: Check proofs, regressions, demo and axiom dependencies
+        run: bash scripts/verify.sh

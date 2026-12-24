@@ -1,0 +1,12 @@
+{
+  "title": "BRC-Lean: Binary relation constraints in PG-Schema",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {"name": "Tomaszuk, Dominik", "orcid": "0000-0003-1806-067X"},
+    {"name": "Korniłowicz, Artur"},
+    {"name": "Fletcher, George"}
+  ],
+  "description": "Lean 4 proofs and executable procedures for implication, counterexamples and minimum-cardinality normalization of conjunctive binary relation constraints on a single endpoint relation.",
+  "keywords": ["Lean 4", "property graphs", "formal verification", "binary relations"]
+}
