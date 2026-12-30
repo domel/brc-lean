@@ -22,9 +22,9 @@ The tested x86_64 Linux binary reports Lean 4.36.0, commit
 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9. Lake and Std ship with this
 toolchain. The manifest contains no dependency packages.
 
-The 18 regression examples cover empty carriers, empty relations on
+The 23 regression examples cover empty carriers, empty relations on
 nonempty carriers, isolated vertices, loops, target-only vertices,
-cycles, vacuity, inconsistency, witnesses and normal forms. The demo
+cycles, vacuity, inconsistency, witnesses, normal forms and typed implication. The demo
 reports a valid implication, then a failure with pairs (3,2), (3,4),
 (4,1), (4,2), then ACC as the minimum for ACC ASM IRF.
 
@@ -56,12 +56,12 @@ certify. The clean build reported the following transitive dependencies.
 
 | Dependencies | Declarations |
 | --- | ---: |
-| none | 18 |
+| none | 20 |
 | propext | 15 |
-| propext, Quot.sound | 16 |
-| propext, Classical.choice, Quot.sound | 44 |
+| propext, Quot.sound | 20 |
+| propext, Classical.choice, Quot.sound | 57 |
 
-The 93 entries comprise 92 theorems and one executable definition.
+The 112 entries comprise 111 theorems and one executable definition.
 The script rejects extra assumptions, duplicate entries and missing output.
 The kernel checks ordinary proof terms, including reductions by decide
 and decide +kernel. No native_decide or project axioms are used. The

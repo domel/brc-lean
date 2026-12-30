@@ -61,7 +61,7 @@ theorem empty_of_profile (h : profile R = emptyProfile) : Empty R :=
   ref_irf_empty.mp ⟨(profile_has R REF).mp (by rw [h]; rfl),
     (profile_has R IRF).mp (by rw [h]; rfl)⟩
 
-/-- Appendix B, Table 13 in manuscript order, with zero-based vertex indices. -/
+/-- Appendix B, Table 12 in manuscript order, with zero-based vertex indices. -/
 def witnesses : List (Flags × List (Fin 4 × Fin 4)) := [
   (⟨false, false, true, false, false, false, false, false, false⟩, [(1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]),
   (⟨false, false, false, false, false, false, false, true, false⟩, [(1, 2), (2, 0), (2, 1), (2, 2)]),

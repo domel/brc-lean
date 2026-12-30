@@ -70,4 +70,18 @@ example : minimum (minimum symAsm) = minimum refIrf := by
   rw [minimum_idempotent]
   exact minimum_eq_iff.{0}.mpr (normalize_eq_iff_equivalent.mp (by decide))
 
+private def vacuous : Declaration := ⟨false,false,false,false,false,false,false,false,false⟩
+private def acyclic : Declaration := { vacuous with acc := true }
+private def five : Edges (Fin 5) := fun x y => x + 1 == y
+
+set_option maxRecDepth 8192 in
+example : typedCheck five vacuous acyclic = false := by decide +kernel
+example : typedCheck noEdges vacuous acyclic = true := by decide +kernel
+example : typedCheck pair vacuous antOnly = true := by decide +kernel
+example : typedCheck loop accNtr antOnly = false := by decide +kernel
+
+-- A reciprocal label pair also admits an asymmetric four-cycle.
+example : typedCheck (fun x y : Fin 2 => x != y) { vacuous with asm := true }
+    acyclic = false := by decide +kernel
+
 end BRC.Regression

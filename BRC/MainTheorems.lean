@@ -1,3 +1,4 @@
+import BRC.Certificates
 import BRC.Normalization
 import BRC.Subrelations
 
